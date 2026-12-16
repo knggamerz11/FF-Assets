@@ -1,0 +1,1064 @@
+=== NB_001  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -8784012281737666301)
+Animator on GameObject 'NB_001'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id 71620400971658868
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== qiu1 (3)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -8755459236133633484)
+Animator on GameObject 'qiu1 (3)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -2953773905314448959
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== 2NBGP_PUGC_ZETSU_Rig  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -8695258232541620538)
+Animator on GameObject '2NBGP_PUGC_ZETSU_Rig'
+
+  enabled: yes
+  controller: this file, id -7830164840842397326
+  avatar: this file, id 2472115506509206264
+  culling mode: CullUpdateTransforms
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== EFF  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -8606316392288649187)
+Animator on GameObject 'EFF'
+
+  enabled: yes
+  controller: this file, id -1806726107749504386
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== VFX_2NBGP_BR_BigItem_HidanScythe_Social  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -8569582270186306114)
+Animator on GameObject 'VFX_2NBGP_BR_BigItem_HidanScythe_Social'
+
+  enabled: yes
+  controller: this file, id -6776879282465290590
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (5)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -8523920674660774072)
+Animator on GameObject 'qiu1 (5)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== qiu1 (3)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -8350100784933447222)
+Animator on GameObject 'qiu1 (3)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -2953773905314448959
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== VFX_2NBGP_BR_BigItem_HidanScythe_CurseCircle  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -8345545645199397348)
+Animator on GameObject 'VFX_2NBGP_BR_BigItem_HidanScythe_CurseCircle'
+
+  enabled: yes
+  controller: this file, id 992089340282305215
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (7)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -8344366319636262277)
+Animator on GameObject 'qiu1 (7)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== anim  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -8005566681621619842)
+Animator on GameObject 'anim'
+
+  enabled: yes
+  controller: this file, id -1627474168367559337
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== VFX  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -7970841199693510618)
+Animator on GameObject 'VFX'
+
+  enabled: yes
+  controller: this file, id 7991029798792036188
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (4)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -7802141344064298414)
+Animator on GameObject 'qiu1 (4)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -2953773905314448959
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== 2NBGP_BR_ScrollsAirdrop_Rig  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -7639512126844758139)
+Animator on GameObject '2NBGP_BR_ScrollsAirdrop_Rig'
+
+  enabled: yes
+  controller: this file, id 7128878768172144365
+  avatar: this file, id 5618945058581523321
+  culling mode: CullUpdateTransforms
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== EFF  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -7002782017036790476)
+Animator on GameObject 'EFF'
+
+  enabled: yes
+  controller: this file, id -1806726107749504386
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (4)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -6843421392672150574)
+Animator on GameObject 'qiu1 (4)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -2953773905314448959
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== qiu1 (7)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -6710087175432936100)
+Animator on GameObject 'qiu1 (7)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== 2NBGP_BR_BigItem_Kisame_Shark_Rig  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -6209132117354499022)
+Animator on GameObject '2NBGP_BR_BigItem_Kisame_Shark_Rig'
+
+  enabled: yes
+  controller: this file, id 1693767296634721357
+  avatar: this file, id -5777835418922374669
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== Animator  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -6092220803138747005)
+Animator on GameObject 'Animator'
+
+  enabled: yes
+  controller: this file, id -2377041052238831426
+  avatar: this file, id -2541480395152403078
+  culling mode: CullUpdateTransforms
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (4)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -5975572433939784153)
+Animator on GameObject 'qiu1 (4)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -2953773905314448959
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== Big_Plane_2NB_Sys_Rig  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -5874104079841166544)
+Animator on GameObject 'Big_Plane_2NB_Sys_Rig'
+
+  enabled: yes
+  controller: this file, id -56849227991375109
+  avatar: this file, id 7581901100795153848
+  culling mode: CullUpdateTransforms
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== AnimationRoot  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -5830332186702992909)
+Animator on GameObject 'AnimationRoot'
+
+  enabled: yes
+  controller: this file, id -6407884420573206128
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== anim  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -5796993946067020767)
+Animator on GameObject 'anim'
+
+  enabled: yes
+  controller: this file, id -8315373265317733696
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== vfx1  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -5671337473704895778)
+Animator on GameObject 'vfx1'
+
+  enabled: yes
+  controller: this file, id 2646928968620029824
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== ball01  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -5262325534656224810)
+Animator on GameObject 'ball01'
+
+  enabled: yes
+  controller: none
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== qiu1 (4)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -4500088755770805489)
+Animator on GameObject 'qiu1 (4)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -2953773905314448959
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== 2NBGP_TreeTechAirdrop_Grow_Rig  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -4371242500203231993)
+Animator on GameObject '2NBGP_TreeTechAirdrop_Grow_Rig'
+
+  enabled: yes
+  controller: this file, id 1265846544125316610
+  avatar: this file, id 3549457428695150462
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== VFX_2NBGP_BR_BigItem_HidanScythe_CurseMask  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -4237341341611583031)
+Animator on GameObject 'VFX_2NBGP_BR_BigItem_HidanScythe_CurseMask'
+
+  enabled: yes
+  controller: this file, id 1986030026229781320
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== VFX_2NBGP_BR_BigItem_ItachiFlame_BurnGround_Low  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -3600270751837654147)
+Animator on GameObject 'VFX_2NBGP_BR_BigItem_ItachiFlame_BurnGround_Low'
+
+  enabled: yes
+  controller: this file, id -2255980134238671671
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== VFX_2NBGP_BR_BigItem_DeidaraBombBird  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -3194669026736687364)
+Animator on GameObject 'VFX_2NBGP_BR_BigItem_DeidaraBombBird'
+
+  enabled: yes
+  controller: this file, id 498373449313110834
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== (from NB1) VFX_NB_GP_TECHAIRDROP  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -3148260588771859283)
+Animator on GameObject '(from NB1) VFX_NB_GP_TECHAIRDROP'
+
+  enabled: yes
+  controller: this file, id -8078813793491995411
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (6)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -2946917083046643205)
+Animator on GameObject 'qiu1 (6)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== qiu1 (4)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -1858840620099562762)
+Animator on GameObject 'qiu1 (4)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -2953773905314448959
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== Smoke01  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -1780765781582694178)
+Animator on GameObject 'Smoke01'
+
+  enabled: yes
+  controller: none
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== VFX_2NBGP_BR_BigItem_HidanScythe_CurseCircle_Low  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -1759582218228768682)
+Animator on GameObject 'VFX_2NBGP_BR_BigItem_HidanScythe_CurseCircle_Low'
+
+  enabled: yes
+  controller: this file, id 992089340282305215
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== (from NB1) VFX_NB_GP_TECHAIRDROP  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id -96569759290002472)
+Animator on GameObject '(from NB1) VFX_NB_GP_TECHAIRDROP'
+
+  enabled: yes
+  controller: this file, id -8078813793491995411
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== 2NBGP_BR_BigItem_Kisame_Shark_Rig  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 214130238671515527)
+Animator on GameObject '2NBGP_BR_BigItem_Kisame_Shark_Rig'
+
+  enabled: yes
+  controller: this file, id 1693767296634721357
+  avatar: this file, id -5777835418922374669
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (3)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 972589562700571466)
+Animator on GameObject 'qiu1 (3)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -2953773905314448959
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== vfx1  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 999857760946444007)
+Animator on GameObject 'vfx1'
+
+  enabled: yes
+  controller: this file, id 2182381137986432060
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== 2NBGP_BR_ScrollsAirdrop_Rig  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 1826908129616122908)
+Animator on GameObject '2NBGP_BR_ScrollsAirdrop_Rig'
+
+  enabled: yes
+  controller: this file, id 7128878768172144365
+  avatar: this file, id 5618945058581523321
+  culling mode: CullUpdateTransforms
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (5)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 1890156661867917802)
+Animator on GameObject 'qiu1 (5)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== qiu1 (6)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 1981308574025169002)
+Animator on GameObject 'qiu1 (6)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== qiu1 (6)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 2251338022311857812)
+Animator on GameObject 'qiu1 (6)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== AnimationRoot  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 2391075321143725036)
+Animator on GameObject 'AnimationRoot'
+
+  enabled: yes
+  controller: this file, id -6407884420573206128
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== VFX  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 2566015579244990355)
+Animator on GameObject 'VFX'
+
+  enabled: yes
+  controller: this file, id 2742090856882531061
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (7)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 2970980220220319333)
+Animator on GameObject 'qiu1 (7)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== EFF  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 3133353777921128988)
+Animator on GameObject 'EFF'
+
+  enabled: yes
+  controller: this file, id -1806726107749504386
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== VFX  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 3148528401146928058)
+Animator on GameObject 'VFX'
+
+  enabled: yes
+  controller: this file, id 2742090856882531061
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (5)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 3297254360222681188)
+Animator on GameObject 'qiu1 (5)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== qiu1 (7)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 3436945050626121211)
+Animator on GameObject 'qiu1 (7)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== 2NBGP_BR_BigItem_Kisame_Shark_Rig  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 3634627367830638181)
+Animator on GameObject '2NBGP_BR_BigItem_Kisame_Shark_Rig'
+
+  enabled: yes
+  controller: this file, id 1693767296634721357
+  avatar: this file, id -5777835418922374669
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== VFX_2NBGP_BR_BigItem_ItachiFlame_BurnGround  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 3953449255801810416)
+Animator on GameObject 'VFX_2NBGP_BR_BigItem_ItachiFlame_BurnGround'
+
+  enabled: yes
+  controller: this file, id -2255980134238671671
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== VFX_2NBGP_BR_BigItem_DeidaraBombBird  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 3993275173553477314)
+Animator on GameObject 'VFX_2NBGP_BR_BigItem_DeidaraBombBird'
+
+  enabled: yes
+  controller: this file, id 498373449313110834
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== anim  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 4131942005856185294)
+Animator on GameObject 'anim'
+
+  enabled: yes
+  controller: this file, id 1268509451109426843
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== AirTransporter_2NBGP  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 4373009739239921534)
+Animator on GameObject 'AirTransporter_2NBGP'
+
+  enabled: yes
+  controller: this file, id -56849227991375109
+  avatar: this file, id 7581901100795153848
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== door  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 4455191313811605863)
+Animator on GameObject 'door'
+
+  enabled: yes
+  controller: this file, id -4686171490956895505
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (3)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 4539686143902402673)
+Animator on GameObject 'qiu1 (3)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -2953773905314448959
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== VFX  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 5017758647505079973)
+Animator on GameObject 'VFX'
+
+  enabled: yes
+  controller: this file, id 7991029798792036188
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== vfx1  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 5018018020720555012)
+Animator on GameObject 'vfx1'
+
+  enabled: yes
+  controller: this file, id 2182381137986432060
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== VFX_2NBGP_BR_Meteorite_Stone  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 5430651136591832356)
+Animator on GameObject 'VFX_2NBGP_BR_Meteorite_Stone'
+
+  enabled: no
+  controller: this file, id -7954504942126340739
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (3)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 5736941136919099098)
+Animator on GameObject 'qiu1 (3)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -2953773905314448959
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== ball01  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 5842294442052118412)
+Animator on GameObject 'ball01'
+
+  enabled: yes
+  controller: none
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== qiu1 (7)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 6481734741440876521)
+Animator on GameObject 'qiu1 (7)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== NB_001  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 7481154381932578670)
+Animator on GameObject 'NB_001'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id 71620400971658868
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== VFX_2NBGP_BR_BigItem_DeidaraBombBird  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 7527453104769943181)
+Animator on GameObject 'VFX_2NBGP_BR_BigItem_DeidaraBombBird'
+
+  enabled: yes
+  controller: this file, id 498373449313110834
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== vfx1  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 7707365780794210488)
+Animator on GameObject 'vfx1'
+
+  enabled: yes
+  controller: this file, id 2646928968620029824
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== qiu1 (5)  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 8344616437249872383)
+Animator on GameObject 'qiu1 (5)'
+
+  enabled: yes
+  controller: none
+  avatar: this file, id -968464922183092923
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+No AnimatorController is assigned, so this Animator stores no animation clips.
+
+=== Model  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 8522682684750782829)
+Animator on GameObject 'Model'
+
+  enabled: yes
+  controller: this file, id -6686608631849239871
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== 2NBGP_PUGC_ZETSU_Rig  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 8673103519767898533)
+Animator on GameObject '2NBGP_PUGC_ZETSU_Rig'
+
+  enabled: yes
+  controller: this file, id -7830164840842397326
+  avatar: this file, id 2472115506509206264
+  culling mode: CullUpdateTransforms
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== 2NBGP_BR_BigItem_Kisame_Shark_Rig  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 8796429659903679652)
+Animator on GameObject '2NBGP_BR_BigItem_Kisame_Shark_Rig'
+
+  enabled: yes
+  controller: this file, id 1693767296634721357
+  avatar: this file, id -5777835418922374669
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== EFF  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 9150185203966919661)
+Animator on GameObject 'EFF'
+
+  enabled: yes
+  controller: this file, id -1806726107749504386
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.
+
+=== VFX_2NBGP_BR_Meteorite_Stone  (mutliregionres_bigeventb.Zx~2FKreKzRp3S9VJ~2B2tjMVFIZbK0~3D, id 9176837653534000005)
+Animator on GameObject 'VFX_2NBGP_BR_Meteorite_Stone'
+
+  enabled: no
+  controller: this file, id -7954504942126340739
+  avatar: none
+  culling mode: AlwaysAnimate
+  update mode: Normal
+  apply root motion: no
+  linear velocity blending: no
+  has transform hierarchy: yes
+  constant-clip sampling optimization: yes
+
+The controller and its clips live in separate objects (AnimatorController / AnimationClip) - open the file that contains them.

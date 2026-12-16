@@ -1,0 +1,816 @@
+{
+ "name": "UIFX_2NBGP_UIHud2NBGPBigItemsAcquiredBannerNotification_NanBombPaper_In",
+ "legacy": true,
+ "compressed": false,
+ "rotation": [
+  {
+   "path": "Win03",
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": [
+       -0.1736481785774231,
+       0.9848077297210693,
+       2.829088074918218e-08,
+       -1.6044555195549037e-07
+      ],
+      "inSlope": [
+       0.9095146656036377,
+       0.1460122913122177,
+       -1.4817879900874686e-07,
+       -2.378854269124986e-08
+      ],
+      "outSlope": [
+       0.9095146656036377,
+       0.1460122913122177,
+       -1.4817879900874686e-07,
+       -2.378854269124986e-08
+      ]
+     },
+     {
+      "time": 0.03333333507180214,
+      "value": [
+       -0.14333102107048035,
+       0.9896748065948486,
+       2.3351587330466828e-08,
+       -1.6123850343774393e-07
+      ],
+      "inSlope": [
+       1.6622523069381714,
+       0.1982465386390686,
+       -2.7081529196948395e-07,
+       -3.2298427043997435e-08
+      ],
+      "outSlope": [
+       1.6622523069381714,
+       0.1982465386390686,
+       -2.7081529196948395e-07,
+       -3.2298427043997435e-08
+      ]
+     },
+     {
+      "time": 0.06666667014360428,
+      "value": [
+       -0.062831349670887,
+       0.9980241656303406,
+       1.0236526293283532e-08,
+       -1.6259878066193778e-07
+      ],
+      "inSlope": [
+       2.9233055114746094,
+       0.13492941856384277,
+       -4.7626696186853223e-07,
+       -2.1982627274041988e-08
+      ],
+      "outSlope": [
+       2.9233055114746094,
+       0.13492941856384277,
+       -4.7626696186853223e-07,
+       -2.1982627274041988e-08
+      ]
+     },
+     {
+      "time": 0.10000000894069672,
+      "value": [
+       0.05155603960156441,
+       0.9986701011657715,
+       -8.39954505948981e-09,
+       -1.6270401204110385e-07
+      ],
+      "inSlope": [
+       3.6689231395721436,
+       -0.2202281504869461,
+       -5.977434511805768e-07,
+       3.5879782700476426e-08
+      ],
+      "outSlope": [
+       3.6689231395721436,
+       -0.2202281504869461,
+       -5.977434511805768e-07,
+       3.5879782700476426e-08
+      ]
+     },
+     {
+      "time": 0.13333334028720856,
+      "value": [
+       0.18176352977752686,
+       0.9833422899246216,
+       -2.961303913195934e-08,
+       -1.6020679538542026e-07
+      ],
+      "inSlope": [
+       3.8593602180480957,
+       -0.7133737802505493,
+       -6.287696123763453e-07,
+       1.1622320528204e-07
+      ],
+      "outSlope": [
+       3.8593602180480957,
+       -0.7133737802505493,
+       -6.287696123763453e-07,
+       1.1622320528204e-07
+      ]
+     },
+     {
+      "time": 0.1666666716337204,
+      "value": [
+       0.30884671211242676,
+       0.9511118531227112,
+       -5.031751726392031e-08,
+       -1.5495579930302483e-07
+      ],
+      "inSlope": [
+       3.505220413208008,
+       -1.1058588027954102,
+       -5.710729737984366e-07,
+       1.8016714875557227e-07
+      ],
+      "outSlope": [
+       3.505220413208008,
+       -1.1058588027954102,
+       -5.710729737984366e-07,
+       1.8016714875557227e-07
+      ]
+     },
+     {
+      "time": 0.20000000298023224,
+      "value": [
+       0.41544488072395325,
+       0.9096183776855469,
+       -6.768456728423189e-08,
+       -1.481956530824391e-07
+      ],
+      "inSlope": [
+       2.6819119453430176,
+       -1.1710124015808105,
+       -4.3693893303498044e-07,
+       1.907822309021867e-07
+      ],
+      "outSlope": [
+       2.6819119453430176,
+       -1.1710124015808105,
+       -4.3693893303498044e-07,
+       1.907822309021867e-07
+      ]
+     },
+     {
+      "time": 0.23333333432674408,
+      "value": [
+       0.4876408278942108,
+       0.8730443716049194,
+       -7.944677804516687e-08,
+       -1.4223698485693603e-07
+      ],
+      "inSlope": [
+       1.4815524816513062,
+       -0.7793560028076172,
+       -2.413755453289923e-07,
+       1.2697319107246585e-07
+      ],
+      "outSlope": [
+       1.4815524816513062,
+       -0.7793560028076172,
+       -2.413755453289923e-07,
+       1.2697319107246585e-07
+      ]
+     },
+     {
+      "time": 0.2666666805744171,
+      "value": [
+       0.5142150521278381,
+       0.8576613068580627,
+       -8.377627125355502e-08,
+       -1.3973077273021772e-07
+      ],
+      "inSlope": [
+       0.7972264289855957,
+       -0.46149176359176636,
+       -1.2988473940822587e-07,
+       7.518633537983987e-08
+      ],
+      "outSlope": [
+       0.7972264289855957,
+       -0.46149176359176636,
+       -1.2988473940822587e-07,
+       7.518633537983987e-08
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "euler": [],
+ "position": [],
+ "scale": [
+  {
+   "path": "Win03",
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": [
+       25.0,
+       25.0,
+       25.0
+      ],
+      "inSlope": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "outSlope": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "time": 0.30000001192092896,
+      "value": [
+       52.0,
+       52.0,
+       52.0
+      ],
+      "inSlope": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "outSlope": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "float": [
+  {
+   "path": "Win01",
+   "attribute": "material._ColorAlphaBrightnessContrast.x",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 1.7999999523162842,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.20000000298023224,
+      "value": 1.7999999523162842,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win01",
+   "attribute": "material._ColorAlphaBrightnessContrast.y",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.20000000298023224,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win01",
+   "attribute": "material._ColorAlphaBrightnessContrast.z",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.20000000298023224,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win01",
+   "attribute": "material._ColorAlphaBrightnessContrast.w",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.20000000298023224,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win01",
+   "attribute": "material._Mask_ST.x",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": -0.6000000238418579,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.30000001192092896,
+      "value": -0.6000000238418579,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win01",
+   "attribute": "material._Mask_ST.y",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.30000001192092896,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win01",
+   "attribute": "material._Mask_ST.z",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 0.029999999329447746,
+      "inSlope": 0.42049458622932434,
+      "outSlope": 0.42049458622932434
+     },
+     {
+      "time": 0.30000001192092896,
+      "value": 0.6600000262260437,
+      "inSlope": -0.01081890519708395,
+      "outSlope": -0.01081890519708395
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win01",
+   "attribute": "material._Mask_ST.w",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.30000001192092896,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win01",
+   "attribute": "material._AnimationSettings.x",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.20000000298023224,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win01",
+   "attribute": "material._AnimationSettings.y",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.20000000298023224,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win01",
+   "attribute": "material._AnimationSettings.z",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.20000000298023224,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win01",
+   "attribute": "material._AnimationSettings.w",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.20000000298023224,
+      "value": 0.4000000059604645,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 1.0,
+      "value": 0.15000000596046448,
+      "inSlope": -0.49156907200813293,
+      "outSlope": -0.49156907200813293
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win03",
+   "attribute": "material._ColorAlphaBrightnessContrast.x",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.2666666805744171,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.5333333611488342,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.9333333373069763,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win03",
+   "attribute": "material._ColorAlphaBrightnessContrast.y",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.2666666805744171,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.5333333611488342,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.9333333373069763,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win03",
+   "attribute": "material._ColorAlphaBrightnessContrast.z",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 0.0,
+      "inSlope": 0.11059258133172989,
+      "outSlope": 0.11059258133172989
+     },
+     {
+      "time": 0.2666666805744171,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.5333333611488342,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.9333333373069763,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win03",
+   "attribute": "material._ColorAlphaBrightnessContrast.w",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.0,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.2666666805744171,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.5333333611488342,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.9333333373069763,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win02",
+   "attribute": "material._ColorAlphaBrightnessContrast.x",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.10000000149011612,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.2666666805744171,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.46666666865348816,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.800000011920929,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win02",
+   "attribute": "material._ColorAlphaBrightnessContrast.y",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.10000000149011612,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.2666666805744171,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.46666666865348816,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.800000011920929,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win02",
+   "attribute": "material._ColorAlphaBrightnessContrast.z",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.10000000149011612,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.2666666805744171,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.46666666865348816,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.800000011920929,
+      "value": 0.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "path": "Win02",
+   "attribute": "material._ColorAlphaBrightnessContrast.w",
+   "classID": 23,
+   "curve": {
+    "preInfinity": 2,
+    "postInfinity": 2,
+    "keys": [
+     {
+      "time": 0.10000000149011612,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.2666666805744171,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.46666666865348816,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     },
+     {
+      "time": 0.800000011920929,
+      "value": 1.0,
+      "inSlope": 0.0,
+      "outSlope": 0.0
+     }
+    ]
+   }
+  }
+ ],
+ "pptr": [],
+ "sampleRate": 30.0,
+ "wrapMode": 0,
+ "duration": 1.0
+}
